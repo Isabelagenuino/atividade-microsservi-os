@@ -26,10 +26,10 @@ Para aplicar os conceitos além do exemplo clássico de e-commerce, foi criado u
 
 ### 1. Subindo os containers
 No terminal, na raiz do projeto, execute o comando:
-```bash
+
 docker-compose up --build
 
-Comportamento da Infraestrutura:
+### Comportamento da Infraestrutura:
 
 O Docker constrói as imagens isoladas para jogador e partida.
 
